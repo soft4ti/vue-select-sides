@@ -317,7 +317,7 @@ Example:
 
 ## Bugs and Feature Requests
 
-If your problem or idea is not <a href="https://github.com/juliorosseti/vue-select-sides/issues" target="_blank">addressed</a> yet, <a href="https://github.com/juliorosseti/vue-select-sides/issues/new" target="_blank">please open a new issue</a>.
+If your problem or idea is not <a href="https://github.com/soft4ti/vue-select-sides/issues" target="_blank">addressed</a> yet, <a href="https://github.com/juliorosseti/vue-select-sides/issues/new" target="_blank">please open a new issue</a>.
 
 ## Sponsor / Creator
 
